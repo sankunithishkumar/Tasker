@@ -30,7 +30,7 @@ export default function App() {
   return (
     <div>
         <h1>Tasker</h1>
-        <h4><i>The friendly Task Manager</i></h4>
+        <h4><i>The is friendly Task Manager</i></h4>
       <Taskform addTask={addTask} />
       <Tasklist tasks = {tasks}
        updateTask = {updateTask} 
